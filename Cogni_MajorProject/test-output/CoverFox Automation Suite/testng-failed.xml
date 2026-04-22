@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [CoverFox Automation Suite]">
+  <test thread-count="5" name="Regression Suite(failed)">
+    <classes>
+      <class name="Invalid_MobileNum">
+        <methods>
+          <include name="mobilenum"/>
+        </methods>
+      </class> <!-- Invalid_MobileNum -->
+      <class name="Negative_Health">
+        <methods>
+          <include name="NegativeHealth"/>
+        </methods>
+      </class> <!-- Negative_Health -->
+      <class name="Positive_Health">
+        <methods>
+          <include name="PositiveHealth"/>
+        </methods>
+      </class> <!-- Positive_Health -->
+      <class name="Negative_Car">
+        <methods>
+          <include name="NegativeCar"/>
+        </methods>
+      </class> <!-- Negative_Car -->
+      <class name="Positive_Car">
+        <methods>
+          <include name="PositiveCar"/>
+        </methods>
+      </class> <!-- Positive_Car -->
+    </classes>
+  </test> <!-- Regression Suite(failed) -->
+</suite> <!-- Failed suite [CoverFox Automation Suite] -->

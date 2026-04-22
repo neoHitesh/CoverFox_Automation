@@ -1,0 +1,17 @@
+<suite name="CoverFox Automation Suite" verbose="1" parallel="none">
+  <test name="Regression Suite">
+    <classes>
+    		
+    	<class name="Invalid_MobileNum"/>
+    <class name="Invalid_OTP"/>
+    
+  	<class name="Positive_Car"/>
+      <class name="Positive_Health"/>
+      <class name="Negative_Car"/>
+      <class name="Negative_Health"/>
+      
+      
+      
+    </classes>
+  </test>
+</suite>
